@@ -19,3 +19,11 @@ open index.html
 
 - ブラウザだけで完結する水分補給リマインダーアプリ
 - データはlocalStorageに保存（該当する場合）
+
+## デモ
+
+https://toukanno.github.io/water-reminder/
+
+## ライセンス
+
+[MIT License](LICENSE)
